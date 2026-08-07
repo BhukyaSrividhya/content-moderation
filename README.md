@@ -134,7 +134,7 @@ The project is built in Python using PyTorch and Hugging Face Transformers as th
 ---
 ## Team
 Department of Computer Science and Engineering, VNIT Nagpur
-Anshul Agarwal · Harshitha Sudha · Hasnika Reddy · Kavya Namburi · **Srividhya Bhukya**
+Anshul Agarwal · **Srividhya Bhukya** . Harshitha Sudha · Hasnika Reddy · Kavya Namburi
 
 ---
 
